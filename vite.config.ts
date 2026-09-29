@@ -4,6 +4,10 @@ import { VitePWA } from 'vite-plugin-pwa';
 // https://vitejs.dev/config/
 export default defineConfig({
   base: "/",
+  server: {
+    host: true,
+    allowedHosts: true,
+  },
   build: {
     sourcemap: true,
     assetsDir: "code",
